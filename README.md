@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Damian Enriquez 👋</h1>
-<h3 align="center">Senior Full Stack Software Engineer · React / Node.js / TypeScript</h3>
+<h3 align="center">Senior Full Stack Software Engineer</h3>
 
 <p align="center">
   13 years building and scaling web platforms — from insurance and fintech to media and recruiting tech.

@@ -1,6 +1,6 @@
 # Hi, I'm Damian Enriquez
 
-**Senior full-stack software engineer** in Mexico City. For 13 years I've built and scaled web platforms in insurance, fintech, media and recruiting tech. Today I work on config-driven platforms in insurance tech, and I bring agentic AI workflows into everyday engineering: from Claude Code automations to libraries that put an LLM behind a real UI with structural guardrails.
+**Senior software engineer** in Mexico City. For 13 years I've built and scaled web platforms in insurance, fintech, media and recruiting tech. Today I work on config-driven platforms in insurance tech, and I bring agentic AI workflows into everyday engineering: from Claude Code automations to libraries that put an LLM behind a real UI with structural guardrails.
 
 ## Open source
 

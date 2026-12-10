@@ -1,6 +1,6 @@
 # Hi, I'm Damian Enriquez
 
-**Senior software engineer** in Mexico City. For 13 years I've built and scaled web platforms in insurance, fintech, media and recruiting tech. Today I work on config-driven platforms in insurance tech, and I bring agentic AI workflows into everyday engineering: from Claude Code automations to libraries that put an LLM behind a real UI with structural guardrails.
+**Senior software engineer and technical lead** in Mexico City. For 13 years I've built and scaled web platforms in insurance, fintech, media and recruiting tech, working as a full-stack developer, frontend lead and technical lead. Along the way I've shipped online quoting and policy-issuance systems, a self-service video-commerce CMS, a career-tracking platform from the first commit, and shared React component libraries used by several product teams. Today I focus on config-driven platforms and on bringing agentic AI workflows into everyday engineering: from Claude Code automations to libraries that put an LLM behind a real UI with structural guardrails.
 
 ## Open source
 
@@ -38,12 +38,20 @@ All three ship typed ESM, run CI on every change and publish to npm with provena
 ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/-Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 
-## Recent certifications
+## Certifications
 
-- Agentic AI with LangChain and LangGraph (IBM)
-- Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI (IBM)
-- Advanced Prompt Engineering for Everyone (Vanderbilt University)
-- AI-Powered Software and System Design (DeepLearning.AI)
+<a href="https://www.credly.com/badges/b63043e8-2314-4314-b8ab-5f4b642646a1">
+  <img src="assets/claude-certified-architect-foundations.png" alt="Claude Certified Architect – Foundations badge" width="140" align="left" hspace="12">
+</a>
+
+- **[Claude Certified Architect – Foundations](https://www.credly.com/badges/b63043e8-2314-4314-b8ab-5f4b642646a1)** (Anthropic, Dec 2026)
+- Agentic AI with LangChain and LangGraph (IBM / Coursera)
+- AI-Powered Software and System Design (DeepLearning.AI / Coursera)
+- Team Software Engineering with AI (DeepLearning.AI / Coursera)
+- Scaling Serverless Architectures (AWS Training and Certification)
+- In progress: Claude Certified Architect – Professional (CCAR-P)
+
+<br clear="left">
 
 ## Contact
 
